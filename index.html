@@ -1,0 +1,70 @@
+<!--
+Autore   :  MICHAEL FRANCONIERI
+Nome Sito: QUIZ INTERATTIVO
+Versione : 1.0
+-->
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interattivo - JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="startScreen" class="screen active">
+            <div class="quiz-box">
+                <h1>🧠 Quiz JavaScript</h1>
+                <p>Metti alla prova le tue conoscenze!</p>
+                <div class="quiz-info">
+                    <p><strong>10</strong> Domande</p>
+                    <p><strong>1</strong> Punto per risposta corretta</p>
+                </div>
+                <button class="btn btn-primary" id="startBtn">Inizia Quiz</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quizScreen" class="screen">
+            <div class="quiz-box">
+                <div class="quiz-header">
+                    <div class="progress-bar">
+                        <div class="progress" id="progress"></div>
+                    </div>
+                    <p class="question-number">Domanda <span id="currentQuestion">1</span> di <span id="totalQuestions">10</span></p>
+                </div>
+
+                <h2 id="questionText" class="question"></h2>
+
+                <div class="answers" id="answers">
+                    <!-- Answers will be inserted by JavaScript -->
+                </div>
+
+                <button class="btn btn-secondary" id="nextBtn" disabled>Prossima Domanda</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="resultScreen" class="screen">
+            <div class="quiz-box result-box">
+                <div class="result-icon" id="resultIcon"></div>
+                <h2 id="resultTitle"></h2>
+                <div class="score-display">
+                    <p class="score">Punteggio: <span id="scoreValue">0</span>/10</p>
+                    <p class="percentage" id="percentage">0%</p>
+                </div>
+                <div class="result-message" id="resultMessage"></div>
+                <button class="btn btn-primary" id="restartBtn">Riprova</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Creato da Michael Franconieri</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
